@@ -1,4 +1,10 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4a3a14,100:050505&height=170&section=header&text=CANDRA%20%E2%9C%A6&fontSize=70&fontColor=C9A44A&animation=fadeIn&fontAlignY=50&stroke=7a6128&strokeWidth=2" width="100%" alt="PADIL"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1500&color=E8DDB8&center=true&vCenter=true&width=600&height=50&lines=Science+%26+Technology+Researcher" alt="Science & Technology Researcher"/>
+
+</div>
 
 <br clear="both">
 
