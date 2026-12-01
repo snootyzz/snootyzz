@@ -14,7 +14,7 @@
 <div align="center">
 
 <a href="https://instagram.com/padilriyannn"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=C9A44A" alt="Instagram"/></a>
-<a href="https://tiktok.com/@kitkatcrackerz"><img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=C9A44A" alt="TikTok"/></a>
+<a href="https://tiktok.com/@padilriyan122"><img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=C9A44A" alt="TikTok"/></a>
 <a href="https://github.com/snootyzz"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=C9A44A" alt="GitHub"/></a>
 
 </div>
